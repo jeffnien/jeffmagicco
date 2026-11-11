@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="探索演出形式，依活動條件取得初步估價。"><title>演出作品集｜演出規劃與估價</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<header><a class="brand" href="#">✦ <span>演出作品集</span></a><nav aria-label="主選單"><a href="#about">演出介紹</a><a href="#reel">演出精華</a><a class="pill" href="#estimate">規劃演出 ↗</a></nav></header>
+<main>
+<section class="hero"><div class="wrap hero-content"><span class="eyebrow">LIVE PERFORMANCE</span><h1>讓活動<br>有一個難忘的<span>現場</span></h1><p>從賓客席間的近距離互動，到全場聚焦的舞台演出。<br>依照你的場合與預算，找到合適的演出形式。</p><div class="actions"><a class="button" href="#estimate">開始估價 ↗</a><a class="secondary" href="#reel">觀看演出精華 ↓</a></div></div><small class="image-note">舞台示意圖</small></section>
+<section class="wrap intro" id="about"><div><span class="eyebrow">ABOUT</span><h2>演出介紹</h2></div><div><p>這裡將放上表演者的藝名、個人簡介、擅長的演出形式及服務地區。</p><p class="muted">網站目前使用示範內容。下方項目與價格僅供試用估價功能。</p></div></section>
+<section class="wrap reel" id="reel"><span class="eyebrow">SHOWREEL</span><h2>演出精華</h2><div class="reel-panel"><div class="reel-copy"><span aria-hidden="true" class="play">▷</span><h3>演出影片準備中</h3><p>正式精華影片將在此播放。</p></div></div></section>
+<section class="estimate" id="estimate"><div class="wrap"><span class="eyebrow">PLAN YOUR EVENT</span><h2>演出規劃與估價</h2><p class="muted">輸入活動條件，取得推薦方案，或自行勾選表演項目試算。示範金額以新台幣計。</p>
+<div class="layout"><form id="quote"><div class="fields">
+<label>活動場合<select name="occasion"><option>企業活動</option><option>婚禮</option><option>私人派對</option><option>校園活動</option><option>其他場合</option></select></label>
+<label>預算上限（NT$）<input name="budget" type="number" value="25000" min="0" max="100000000" step="1" required></label>
+<label>觀眾人數<input name="people" type="number" value="80" min="1" max="100000" step="1" required></label>
+<label>現場舞台<select name="stage"><option value="yes">有舞台</option><option value="no">無舞台</option><option value="unknown">尚未確認</option></select></label>
+<label class="wide">想看的表演類型<select name="type"><option value="all">都可以</option><option value="close">近距離互動</option><option value="interactive">全場互動</option><option value="stage">舞台演出</option></select></label>
+</div><fieldset><legend>估價方式</legend><div class="modes"><label><input type="radio" name="mode" value="recommend" checked> 推薦方案</label><label><input type="radio" name="mode" value="custom"> 自選項目</label></div></fieldset><fieldset id="items" hidden><legend>表演項目</legend><div id="choices"></div></fieldset><button class="button" type="submit">查看估價 ↗</button></form>
+<aside id="result" class="result" aria-live="polite"><span class="eyebrow">初步估價</span><h3>規劃你的演出</h3><p>填寫活動條件後，按「查看估價」。</p></aside></div>
+<details><summary>查看示範預算表</summary><div class="table-scroll"><table><thead><tr><th>表演項目</th><th>時長</th><th>人數上限</th><th>舞台</th><th>基本價</th></tr></thead><tbody id="price-list"></tbody></table></div><p class="muted">示範規則為觀眾超過 100 人時，每項加 NT$3,000。估價區間上限為小計加 15%，四捨五入至百元。交通、場地與額外設備費另議。</p></details></div></section>
+</main><footer class="wrap"><span class="brand">✦ 演出作品集</span><a href="#">回到頂端 ↑</a></footer>
+</body></html>
