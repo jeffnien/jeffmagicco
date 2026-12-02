@@ -98,7 +98,15 @@ input[type=number],select{background:#141310;border-color:#625a4b}
 .scheme-select{display:inline-block;margin-top:12px;color:var(--accent);padding:7px 0}
 @media(min-width:681px){.result{position:sticky;top:20px}}
 @media(max-width:680px){.fields{grid-template-columns:1fr}.fields>label{grid-column:1/-1}nav{row-gap:12px}.quote-notes{padding:18px}}
-.profile-photo img{aspect-ratio:1/1;object-fit:contain;height:auto}.hero .hero-tagline{margin-bottom:8px!important}.hero .hero-endorsement{font-size:clamp(.8rem,1.6vw,.95rem);color:var(--muted);margin-bottom:26px;line-height:1.6}</style></head>
+.profile-photo img{aspect-ratio:1/1;object-fit:contain;height:auto}.hero .hero-tagline{margin-bottom:8px!important}.hero .hero-endorsement{font-size:clamp(.8rem,1.6vw,.95rem);color:var(--muted);margin-bottom:26px;line-height:1.6}
+input[type=date],input[type=time]{width:100%;min-width:0;background:#141310;color:var(--text);border:1px solid #625a4b;border-radius:4px;padding:9px 10px;font:inherit}
+.equipment-details{margin:18px 0;padding:14px;background:transparent}
+.equipment-details .fields{margin-top:16px}
+.equipment-copy{display:inline-block;color:var(--text);background:transparent;font:inherit;margin-top:14px;cursor:pointer}
+.equipment-copy-status:empty{display:none}
+.equipment-copy-status textarea{display:block;width:100%;min-height:150px;margin-top:8px;font:inherit}
+.equipment-copy-status{color:var(--muted);font-size:.9rem}
+.equipment-details.wide{margin:0 0 4px;padding:12px 14px}.equipment-details summary{font-size:.92rem;color:var(--muted)}.equipment-details .fields{grid-template-columns:1fr}.fields>label:has(select[name="audio"]){margin-bottom:0}.equipment-copy-row .equipment-copy{margin-top:0}</style></head>
 <body>
 <header><a class="brand brand-logo" href="#"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QCwRXhpZgAATU0AKgAAAAgABQESAAMAAAABAAEAAAEaAAUAAAABAAAASgEbAAUAAAABAAAAUgEoAAMAAAABAAIAAIdpAAQAAAABAAAAWgAAAAAAAABIAAAAAQAAAEgAAAABAAaQAAAHAAAABDAyMjGRAQAHAAAABAECAwCgAAAHAAAABDAxMDCgAgAEAAAAAQAAANCgAwAEAAAAAQAAAPCkBgADAAAAAQAAAAAAAAAA/+EKnmh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8APD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNi4wLjAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczpwaG90b3Nob3A9Imh0dHA6Ly9ucy5hZG9iZS5jb20vcGhvdG9zaG9wLzEuMC8iIHhtbG5zOklwdGM0eG1wRXh0PSJodHRwOi8vaXB0Yy5vcmcvc3RkL0lwdGM0eG1wRXh0LzIwMDgtMDItMjkvIiBwaG90b3Nob3A6Q3JlZGl0PSJBcHBsZSBQaG90b3MgQ2xlYW4gVXAiIElwdGM0eG1wRXh0OkRpZ2l0YWxTb3VyY2VUeXBlPSJodHRwOi8vY3YuaXB0Yy5vcmcvbmV3c2NvZGVzL2RpZ2l0YWxzb3VyY2V0eXBlL2NvbXBvc2l0ZVdpdGhUcmFpbmVkQWxnb3JpdGhtaWNNZWRpYSIgSXB0YzR4bXBFeHQ6RGlnaXRhbFNvdXJjZUZpbGVUeXBlPSJodHRwOi8vY3YuaXB0Yy5vcmcvbmV3c2NvZGVzL2RpZ2l0YWxzb3VyY2V0eXBlL3RyYWluZWRBbGdvcml0aG1pY01lZGlhIi8+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPD94cGFja2V0IGVuZD0idyI/PgD/7QBiUGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAACkcAVoAAxslRxwCAAACAAIcAm4AFUFwcGxlIFBob3RvcyBDbGVhbiBVcAA4QklNBCUAAAAAABBrS69Jg7QdR0eIkFgUClKi/+ICKElDQ19QUk9GSUxFAAEBAAACGGFwcGwEAAAAbW50clJHQiBYWVogB+YAAQABAAAAAAAAYWNzcEFQUEwAAAAAQVBQTAAAAAAAAAAAAAAAAAAAAAAAAPbWAAEAAAAA0y1hcHBsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKZGVzYwAAAPwAAAAwY3BydAAAASwAAABQd3RwdAAAAXwAAAAUclhZWgAAAZAAAAAUZ1hZWgAAAaQAAAAUYlhZWgAAAbgAAAAUclRSQwAAAcwAAAAgY2hhZAAAAewAAAAsYlRSQwAAAcwAAAAgZ1RSQwAAAcwAAAAgbWx1YwAAAAAAAAABAAAADGVuVVMAAAAUAAAAHABEAGkAcwBwAGwAYQB5ACAAUAAzbWx1YwAAAAAAAAABAAAADGVuVVMAAAA0AAAAHABDAG8AcAB5AHIAaQBnAGgAdAAgAEEAcABwAGwAZQAgAEkAbgBjAC4ALAAgADIAMAAyADJYWVogAAAAAAAA9tUAAQAAAADTLFhZWiAAAAAAAACD3wAAPb////+7WFlaIAAAAAAAAEq/AACxNwAACrlYWVogAAAAAAAAKDgAABELAADIuXBhcmEAAAAAAAMAAAACZmYAAPKnAAANWQAAE9AAAApbc2YzMgAAAAAAAQxCAAAF3v//8yYAAAeTAAD9kP//+6L///2jAAAD3AAAwG7/wAARCADwANADASIAAhEBAxEB/8QAHwAAAQUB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" alt="" width="44" height="48"><span>粘仕杰 Jeffnien</span></a><nav aria-label="主選單"><a href="#reel">演出精華</a><a href="#about">關於我</a><a href="#services">服務</a><a href="#contact">聯絡</a><a class="pill" href="#estimate">規劃演出 ↗</a></nav></header>
 <main>
@@ -151,7 +159,7 @@ input[type=number],select{background:#141310;border-color:#625a4b}
 <article><h3>氣球秀</h3><p>歡迎提供活動場合、觀眾人數與預算，討論氣球秀的演出內容與安排。</p><a href="#estimate">試算氣球秀預算 ↗</a></article>
 <article><h3>客製化氣球花束</h3><p>可透過官方 LINE 詢問花束款式、用途與交付日期。</p><a href="https://line.me/R/ti/p/@437nleof">詢問氣球花束 ↗</a></article>
 </div></section>
-<section class="wrap event-formats" aria-labelledby="formats-title"><h2 id="formats-title">你的活動適合哪種演出？</h2><div class="scheme-list"><article><div class="scheme-heading"><h3>沿桌演出</h3><span class="muted">建議時長 30 分鐘</span></div><p>魔術師親自走入賓客桌邊或聚會人群中，以撲克牌、硬幣、生活小物進行零距離奇蹟演出。沒有舞台隔閡，驚喜就在賓客眼前甚至掌心中發生，最能拉近人與人之間的距離，適合餐敘暖場、VIP 接待與私人派對。</p><a class="scheme-select" href="#estimate" data-scheme="沿桌演出">試算這個方案 ↗</a></article><article><div class="scheme-heading"><h3>全場互動秀</h3><span class="muted">建議時長 30 分鐘</span></div><p>結合高張力的舞台視覺魔術與觀眾參與橋段，節奏明快、笑聲不斷。透過邀請現場嘉賓與觀眾共同完成不可思議的互動挑戰，迅速炒熱全場氣氛，是尾牙春酒、謝師宴、企業活動炒熱氣氛的最佳選擇。</p><a class="scheme-select" href="#estimate" data-scheme="全場互動秀">試算這個方案 ↗</a></article><article><div class="scheme-heading"><h3>主題舞台秀</h3><span class="muted">建議時長 30 分鐘</span></div><p>以戲劇化的舞台編排與音樂節奏為核心，呈現具故事感與視覺震撼的專業舞台魔術。從經典手法到大型幻術效果層層推進，兼具藝術美感與娛樂性，適合企業晚宴、婚宴主秀、品牌發表與開幕典禮。</p><a class="scheme-select" href="#estimate" data-scheme="主題舞台秀">試算這個方案 ↗</a></article><article><div class="scheme-heading"><h3>大型舞台演出</h3><span class="muted">建議時長 35 分鐘</span></div><p>專為中大型盛典打造的旗艦級舞台大秀。結合高規格大型幻術道具、華麗聲光節奏與震撼全場的視覺特效，帶來如同劇院級的感官衝擊，適合大型企業年會、藝術節慶、企業活動。</p><a class="scheme-select" href="#estimate" data-scheme="大型舞台演出">試算這個方案 ↗</a></article><article><div class="scheme-heading"><h3>歡樂氣球秀</h3><span class="muted">建議時長 40 分鐘</span></div><p>充滿活力與戲劇張力的造型氣球表演！表演者隨著音樂節奏現場極速創作各式精緻大型氣球作品，並搭配幽默肢體互動，將現場變成歡樂的氣球嘉年華，深受親子家庭與全齡觀眾喜愛。</p><a class="scheme-select" href="#estimate" data-scheme="歡樂氣球秀">試算這個方案 ↗</a></article><article><div class="scheme-heading"><h3>魔幻氣球秀</h3><span class="muted">建議時長 40 分鐘</span></div><p>一次擁有雙重驚喜的人氣組合！將奇幻的視覺魔術與繽紛的造型氣球巧妙融合，既有魔術帶來的神祕震撼，又有氣球互動的熱鬧與童趣，節奏豐富零冷場，最適合家庭日、校園慶典與多元年齡層的活動場合。</p><a class="scheme-select" href="#estimate" data-scheme="魔幻氣球秀">試算這個方案 ↗</a></article><article><div class="scheme-heading"><h3>造型氣球</h3><span class="muted">建議時長 60 分鐘</span></div><p>於活動現場定點駐站，依賓客喜好即時手工折出各式可愛動物、花束、皇冠、武器等精緻造型氣球作為伴手禮。兼具視覺吸睛度與高互動性，能有效吸引人潮駐足並提升活動滿意度，適合園遊會、商場活動與婚宴迎賓。</p><a class="scheme-select" href="#estimate" data-scheme="造型氣球">試算這個方案 ↗</a></article></div><a class="secondary scheme-estimate" href="#estimate">選擇方案與試算費用 ↓</a></section>
+<section class="wrap event-formats" aria-labelledby="formats-title"><h2 id="formats-title">你的活動適合哪種演出？</h2><div class="scheme-list"><article><div class="scheme-heading"><h3>沿桌演出</h3><span class="muted">建議時長 20～30 分鐘</span></div><p>魔術師親自走入賓客桌邊或聚會人群中，以撲克牌、硬幣、生活小物進行零距離奇蹟演出。沒有舞台隔閡，驚喜就在賓客眼前甚至掌心中發生，最能拉近人與人之間的距離，適合餐敘暖場、VIP 接待與私人派對。</p><a class="scheme-select" href="#estimate" data-scheme="沿桌演出">試算這個方案 ↗</a></article><article><div class="scheme-heading"><h3>全場互動秀</h3><span class="muted">建議時長 15～30 分鐘</span></div><p>結合高張力的舞台視覺魔術與觀眾參與橋段，節奏明快、笑聲不斷。透過邀請現場嘉賓與觀眾共同完成不可思議的互動挑戰，迅速炒熱全場氣氛，是尾牙春酒、謝師宴、企業活動炒熱氣氛的最佳選擇。</p><a class="scheme-select" href="#estimate" data-scheme="全場互動秀">試算這個方案 ↗</a></article><article><div class="scheme-heading"><h3>主題舞台秀</h3><span class="muted">建議時長 15～30 分鐘</span></div><p>以戲劇化的舞台編排與音樂節奏為核心，呈現具故事感與視覺震撼的專業舞台魔術。從經典手法到大型幻術效果層層推進，兼具藝術美感與娛樂性，適合企業晚宴、婚宴主秀、品牌發表與開幕典禮。</p><a class="scheme-select" href="#estimate" data-scheme="主題舞台秀">試算這個方案 ↗</a></article><article><div class="scheme-heading"><h3>大型舞台演出</h3><span class="muted">建議時長 20～30 分鐘</span></div><p>專為中大型盛典打造的旗艦級舞台大秀。結合高規格大型幻術道具、華麗聲光節奏與震撼全場的視覺特效，帶來如同劇院級的感官衝擊，適合大型企業年會、藝術節慶、企業活動。</p><a class="scheme-select" href="#estimate" data-scheme="大型舞台演出">試算這個方案 ↗</a></article><article><div class="scheme-heading"><h3>歡樂氣球秀</h3><span class="muted">建議時長 20～40 分鐘</span></div><p>充滿活力與戲劇張力的造型氣球表演！表演者隨著音樂節奏現場極速創作各式精緻大型氣球作品，並搭配幽默肢體互動，將現場變成歡樂的氣球嘉年華，深受親子家庭與全齡觀眾喜愛。</p><a class="scheme-select" href="#estimate" data-scheme="歡樂氣球秀">試算這個方案 ↗</a></article><article><div class="scheme-heading"><h3>魔幻氣球秀</h3><span class="muted">建議時長 20～40 分鐘</span></div><p>一次擁有雙重驚喜的人氣組合！將奇幻的視覺魔術與繽紛的造型氣球巧妙融合，既有魔術帶來的神祕震撼，又有氣球互動的熱鬧與童趣，節奏豐富零冷場，最適合家庭日、校園慶典與多元年齡層的活動場合。</p><a class="scheme-select" href="#estimate" data-scheme="魔幻氣球秀">試算這個方案 ↗</a></article><article><div class="scheme-heading"><h3>造型氣球</h3><span class="muted">建議時長 30～60 分鐘</span></div><p>於活動現場定點駐站，依賓客喜好即時手工折出各式可愛動物、花束、皇冠、武器等精緻造型氣球作為伴手禮。兼具視覺吸睛度與高互動性，能有效吸引人潮駐足並提升活動滿意度，適合園遊會、商場活動與婚宴迎賓。</p><a class="scheme-select" href="#estimate" data-scheme="造型氣球">試算這個方案 ↗</a></article></div><a class="secondary scheme-estimate" href="#estimate">選擇方案與試算費用 ↓</a></section>
 <section class="estimate" id="estimate"><div class="wrap"><span class="eyebrow">PLAN YOUR EVENT</span><h2>演出規劃與估價</h2><p class="muted">選擇活動條件，查看適合的方案與未稅參考費用，再帶著結果到 LINE 確認檔期與正式報價。</p>
 
 <div class="layout"><form id="quote"><div class="fields">
@@ -159,16 +167,25 @@ input[type=number],select{background:#141310;border-color:#625a4b}
 <label>活動類別<select name="occasionCategory"><option>企業活動</option><option>婚禮</option><option>私人派對</option><option>校園活動</option><option>飯店與餐飲活動</option><option>公開與公益活動</option><option>交流活動</option><option>其他場合</option></select></label>
 <label>具體場合<select name="occasion"></select></label>
 </div>
+<label>活動日期<input type="date" name="eventDate"></label>
+<label>預計演出時段<select name="eventPeriod"><option>尚未確定</option><option>午間</option><option>晚間</option><option>指定時間</option></select></label>
+<label class="wide" id="event-time-field" hidden>預計演出時間<input type="time" name="eventTime"></label>
 <label class="wide">活動縣市<select name="city"><option value="">尚未確定</option><option>臺北市</option><option>新北市</option><option>桃園市</option><option>臺中市</option><option>臺南市</option><option>高雄市</option><option>基隆市</option><option>新竹市</option><option>嘉義市</option><option>新竹縣</option><option>苗栗縣</option><option>彰化縣</option><option>南投縣</option><option>雲林縣</option><option>嘉義縣</option><option>屏東縣</option><option>宜蘭縣</option><option>花蓮縣</option><option>臺東縣</option><option>澎湖縣</option><option>金門縣</option><option>連江縣</option><option>海外</option></select></label>
+<label class="wide">預計演出預算（未稅）<select name="budget"><option value="" selected disabled>請選擇預計預算</option><option value="none">先看推薦方案</option><option value="10000">10,000 元以下</option><option value="15000">10,000～15,000 元</option><option value="20000">15,000～20,000 元</option><option value="above">20,000 元以上</option></select></label>
 <label class="wide">想看的演出類型<select name="type"><option value="all">都可以，請推薦</option><option value="沿桌演出">沿桌演出</option><option value="全場互動秀">全場互動秀</option><option value="主題舞台秀">主題舞台秀</option><option value="大型舞台演出">大型舞台演出</option><option value="歡樂氣球秀">歡樂氣球秀</option><option value="魔幻氣球秀">魔幻氣球秀</option><option value="造型氣球">造型氣球</option></select></label>
 
+<label class="wide">希望演出時長<select name="duration"><option value="" selected disabled>請選擇演出時長</option><option value="default">依方案建議</option><option value="10">5～10 分鐘</option><option value="20">10～20 分鐘</option><option value="30">20～30 分鐘</option><option value="40">30～40 分鐘</option><option value="50">40～50 分鐘</option><option value="60">50～60 分鐘</option><option value="discuss">另行討論</option></select><small class="muted">依方案建議使用方案參考費用；指定時長依費用標準試算。</small></label>
 <label>觀眾人數<input name="people" type="number" value="80" max="100000" step="10" inputmode="numeric" required></label>
-<label>現場舞台<select name="stage"><option value="unknown">尚未確認</option><option value="yes">一般舞台</option><option value="large">大型舞台</option><option value="no">無舞台</option></select></label>
-<label class="wide">音響及麥克風<select name="audio"><option value="unknown">尚未確認</option><option value="yes">現場可提供音響及麥克風</option><option value="no">現場無設備，需協調支援（另計費）</option></select></label>
 <label class="wide">現場配置<select name="layout"><option value="unknown">尚未確定</option><option value="stage">舞台／集中觀賞</option><option value="roaming">近距離／流動互動</option><option value="classroom">教學／小團體互動</option></select></label>
-<label class="wide">預計演出預算（未稅）<select name="budget"><option value="none">先看推薦方案</option><option value="10000">10,000 元以下</option><option value="15000">10,000～15,000 元</option><option value="20000">15,000～20,000 元</option><option value="above">20,000 元以上</option></select></label>
+<label>現場舞台<select name="stage"><option value="unknown">尚未確認</option><option value="yes">一般舞台</option><option value="large">大型舞台</option><option value="no">無舞台</option></select></label>
+<label class="wide">音響及麥克風<select name="audio"><option value="unknown">尚未確認</option><option value="yes">現場可提供音響及麥克風</option><option value="no">現場無設備，需協調支援（另計費）</option></select></label><label>麥克風形式<select name="microphone"><option>尚未確認</option><option>無線頭戴式／耳掛式</option><option>無線手持式</option><option>有線麥克風</option><option>現場無設備，需協調支援</option><option>其他，LINE 補充</option></select></label>
+<label>音樂播放方式<select name="music"><option>尚未確認</option><option>3.5 mm 音源輸入</option><option>藍牙</option><option>由音控協助播放</option><option>其他，LINE 補充</option><option>無法播放，需協調支援</option></select></label>
 
-</div><fieldset><legend>估價方式</legend><div class="modes"><label><input type="radio" name="mode" value="recommend" checked> 推薦方案</label><label><input type="radio" name="mode" value="custom"> 自選項目</label></div></fieldset><fieldset id="items" hidden><legend>表演項目</legend><div id="choices"></div></fieldset></form>
+
+
+
+</div>
+<fieldset><legend>估價方式</legend><div class="modes"><label><input type="radio" name="mode" value="recommend" checked> 推薦方案</label><label><input type="radio" name="mode" value="custom"> 自選項目</label></div></fieldset><fieldset id="items" hidden><legend>表演項目</legend><div id="choices"></div></fieldset></form>
 <aside id="result" class="result" aria-live="polite"><span class="eyebrow">參考價格</span><h3>規劃你的演出</h3><p>選擇活動條件，查看即時推薦與未稅參考價格。</p></aside></div>
 <section class="quote-notes" aria-labelledby="quote-notes-title"><h3 id="quote-notes-title">備註｜場地與報價說明</h3><ul><li><strong>客製化調整</strong><p>以上為標準參考方案，實際費用將依活動地點（雙北以外酌收車馬費）、特殊節日（如除夕、聖誕夜）、是否客製化品牌道具進行微調。</p></li><li><strong>無舞台方案</strong><p>沿桌演出、全場互動秀可採走動式或定點集中互動，無須架設舞台；其中全場互動秀需提供無線麥克風與觀眾能集中視線的空間。</p></li><li><strong>舞台方案</strong><p>主題舞台秀、大型舞台演出需由主辦單位提供基本舞台空間、燈光、專業音響系統及無線／頭戴式麥克風。</p></li><li><strong>硬體設備需求</strong><p>各方案需由主辦方提供演出空間、音響系統及頭戴式麥克風；若場地無設備，可提前協調由我方自備支援，費用另計。</p></li><li><strong>稅務與發票</strong><p>以上報價均為未稅金額，如需開立發票，將另加收 5% 營業稅。</p></li><li>複製方案至官方 LINE，提供活動日期與詳細地點，確認檔期及正式報價。</li></ul></section>
 
@@ -183,14 +200,16 @@ input[type=number],select{background:#141310;border-color:#625a4b}
 <a href="https://linkgoods.com/jeffmagic">魔術課程</a>
 </div></section></main><footer class="wrap"><span class="brand">✦ 粘仕杰 Jeffnien</span><a href="#">回到頂端 ↑</a></footer>
 <script>const catalog = [
-  {name:'沿桌演出',type:'close',minutes:30,min:20,max:null,stage:false,audio:false,low:8000,high:10000,occasions:['飯店與餐飲活動','私人派對']},
-  {name:'全場互動秀',type:'interactive',minutes:30,min:20,max:null,stage:false,audio:true,low:10000,high:18000,occasions:[]},
-  {name:'主題舞台秀',type:'stage',minutes:30,min:20,max:null,stage:true,audio:true,low:10000,high:18000,occasions:[]},
-  {name:'大型舞台演出',type:'stage',minutes:35,min:1,max:1000,stage:true,large:true,audio:true,low:15000,high:20000,occasions:['企業活動','婚禮','校園活動','飯店與餐飲活動','公開與公益活動','交流活動'],exclude:['員工家庭日','餐廳駐點','迎賓接待','VIP 貴賓接待']},
-  {name:'歡樂氣球秀',type:'balloon',minutes:40,min:1,max:null,stage:false,audio:true,low:10000,high:15000,occasions:[]},
-  {name:'魔幻氣球秀',type:'mixed',minutes:40,min:1,max:null,stage:false,audio:true,low:10000,high:18000,occasions:[]},
-  {name:'造型氣球',type:'balloonStation',minutes:60,min:1,max:null,stage:false,audio:false,low:6000,high:10000,occasions:[]},
+  {name:'沿桌演出',type:'close',minutes:'20～30',min:20,max:null,stage:false,audio:false,low:8000,high:10000,occasions:['飯店與餐飲活動','私人派對']},
+  {name:'全場互動秀',type:'interactive',minutes:'15～30',min:20,max:null,stage:false,audio:true,low:10000,high:18000,occasions:[]},
+  {name:'主題舞台秀',type:'stage',minutes:'15～30',min:20,max:null,stage:true,audio:true,low:10000,high:18000,occasions:[]},
+  {name:'大型舞台演出',type:'stage',minutes:'20～30',min:1,max:1000,stage:true,large:true,audio:true,low:15000,high:20000,occasions:['企業活動','婚禮','校園活動','飯店與餐飲活動','公開與公益活動','交流活動'],exclude:['員工家庭日','餐廳駐點','迎賓接待','VIP 貴賓接待']},
+  {name:'歡樂氣球秀',type:'balloon',minutes:'20～40',min:1,max:null,stage:false,audio:true,low:10000,high:15000,occasions:[]},
+  {name:'魔幻氣球秀',type:'mixed',minutes:'20～40',min:1,max:null,stage:false,audio:true,low:10000,high:18000,occasions:[]},
+  {name:'造型氣球',type:'balloonStation',minutes:'30～60',min:1,max:null,stage:false,audio:false,low:6000,high:10000,occasions:[]},
 ];
+const durationPrices = {"10": [[6000, 8000], [8000, 10000], [8000, 10000], [15000, 20000], [6000, 8000], [8000, 10000], [4000, 6000]], "20": [[8000, 10000], [10000, 15000], [10000, 15000], [15000, 20000], [10000, 15000], [8000, 10000], [6000, 8000]], "30": [[8000, 10000], [10000, 15000], [10000, 15000], [15000, 20000], [10000, 15000], [10000, 15000], [8000, 10000]], "40": [[8000, 10000], [15000, 18000], [15000, 18000], [20000, 25000], [10000, 15000], [15000, 18000], [8000, 10000]], "50": [[8000, 10000], [15000, 18000], [15000, 18000], [20000, 30000], [15000, 18000], [15000, 18000], [8000, 10000]], "60": [[8000, 10000], [15000, 18000], [15000, 18000], [20000, 30000], [15000, 18000], [15000, 18000], [8000, 10000]]};
+const defaultPrices = catalog.map(item => [item.low, item.high]);
 const descriptions = {
   "沿桌演出": "魔術師走入賓客桌邊或聚會人群，以撲克牌、硬幣與生活小物帶來近距離魔術。適合餐敘暖場、VIP 接待與私人派對。",
   "全場互動秀": "結合舞台視覺魔術與觀眾參與橋段，邀請嘉賓共同完成魔術，帶動現場氣氛。適合尾牙春酒、謝師宴與企業活動。",
@@ -265,16 +284,28 @@ const occasionGroups = {
   ]
 };
 const heading = '<span class="eyebrow">參考價格</span>';
-const booking = '<p>先複製方案，再到 LINE 貼上內容，確認檔期與正式報價。</p><p class="quote-booking"><a class="button" href="https://line.me/R/ti/p/@437nleof" target="_blank" rel="noopener">到 LINE 詢問 ↗</a></p>';
+const booking = '<p>先複製方案，再到 LINE 貼上內容，確認檔期、正式報價與訂金安排。</p><p class="quote-booking"><a class="button" href="https://line.me/R/ti/p/@437nleof" target="_blank" rel="noopener">到 LINE 詢問 ↗</a></p>';
 const footnote = '<p class="muted">以上為未稅參考費用。交通、設備需求與正式報價，請透過 LINE 確認。氣球服務的人數無固定上限，實際服務量與安排仍需依時長及現場確認。</p>';
 function readForm() {
   const fields = new FormData(form);
+  const prices = durationPrices[fields.get('duration')] || defaultPrices;
+  catalog.forEach((item, index) => {
+    [item.low, item.high] = prices[index];
+  });
   return {
     occasion: fields.get('occasion'),
     city: fields.get('city') || '尚未確定',
+    eventDate: fields.get('eventDate') || '待確認',
+    eventPeriod: fields.get('eventPeriod'),
+    eventTime: fields.get('eventPeriod') === '指定時間' ? fields.get('eventTime') || '待確認' : '',
+    duration: fields.get('duration'),
+    durationLabel: form.elements.duration.selectedOptions[0].textContent,
+    microphone: fields.get('microphone'),
+    music: fields.get('music'),
     occasionGroup: form.elements.occasionCategory.value,
     layout: fields.get('layout'),
     budget: ['none', 'above'].includes(fields.get('budget')) ? Infinity : Number(fields.get('budget')),
+    budgetSelected: fields.get('budget') !== '' && fields.get('budget') !== null,
     budgetLabel: form.elements.budget.selectedOptions[0].textContent,
     people: form.elements.people.valueAsNumber,
     stage: fields.get('stage'),
@@ -304,7 +335,7 @@ function budgetMessage(items, data) {
   const low = items.reduce((sum, item) => sum + price(item, data.people), 0);
   const high = maxPrice(items);
   if (low > data.budget) return '起價超出預算 ' + money(low - data.budget) + '。';
-  if (high > data.budget) return '估價上限超出預算 ' + money(high - data.budget) + '，請透過 LINE 確認可安排內容。';
+  if (high > data.budget) return '此方案可在所選預算內討論安排，完整參考區間為 ' + money(low) + '～' + money(high) + '，實際費用請透過 LINE 確認。';
   return '';
 }
 function renderChoices(data) {
@@ -313,6 +344,10 @@ function renderChoices(data) {
     return;
   }
   const selected = new Set([...choices.querySelectorAll('input:checked')].map(input => input.value));
+  if (!data.budgetSelected || !data.duration) {
+    choices.innerHTML = '<p class="muted">請先選擇預計預算與演出時長，再選自選項目。</p>';
+    return;
+  }
   choices.innerHTML = catalog.map((item, index) => {
     const reasons = restrictions(item, data);
     return `<label class="choice"><input name="item" type="checkbox" value="${index}" ${selected.has(String(index)) ? 'checked' : ''}><span>${item.name} · 建議時長 ${item.minutes} 分鐘 · ${money(item.low)}～${money(item.high)}${reasons.length ? '<small class="muted">（' + reasons.join('、') + '）</small>' : ''}</span></label>`;
@@ -329,33 +364,69 @@ function chooseBest(pool, data) {
     return stagePreference(b) - stagePreference(a) || occasion(b) - occasion(a) || b.high - a.high || b.low - a.low;
   })[0];
 }
+function equipmentQuestions(data) {
+  const questions = [];
+  if (data.microphone === '尚未確認') questions.push('請協助確認可提供的麥克風形式，是否有無線頭戴式／耳掛式麥克風。');
+  if (data.music === '尚未確認') questions.push('請協助確認音樂播放方式，例如 3.5 mm、藍牙或音控協助播放。');
+  if (data.audio === 'no' || data.microphone === '現場無設備，需協調支援' || data.music === '無法播放，需協調支援') {
+    questions.push('需要討論設備支援安排與另計費用。');
+  }
+  return questions.length ? ['設備待確認事項：', ...questions] : [];
+}
+function bookingDetails(data) {
+  return [
+    '',
+    '活動日期：' + data.eventDate,
+    '演出時段：' + data.eventPeriod + (data.eventTime ? ' ' + data.eventTime : ''),
+    '活動場合：' + data.occasion,
+    '活動地點：' + data.city + '（場地名稱與詳細地址待補充）',
+    '觀眾人數：' + data.people + ' 人',
+    '',
+    '希望演出時長：' + data.durationLabel,
+    '預計演出預算（未稅）：' + data.budgetLabel,
+    '現場配置：' + form.elements.layout.selectedOptions[0].textContent,
+    '舞台：' + ({yes:'一般舞台',large:'大型舞台',no:'無',unknown:'尚未確認'})[data.stage],
+    '',
+    '音響及麥克風：' + ({yes:'現場可提供',no:'需協調演出方支援（費用另計）',unknown:'尚未確認'})[data.audio],
+    '麥克風形式：' + data.microphone,
+    '音樂播放方式：' + data.music,
+    ...equipmentQuestions(data),
+  ];
+}
 function quote(items, data) {
   const low = items.reduce((sum, item) => sum + price(item, data.people), 0);
   const high = maxPrice(items);
   const stageNote = data.stage === 'unknown' && items.some(item => item.stage)
     ? '<p class="muted">此方案需要' + (items.some(item => item.large) ? '大型舞台' : '舞台') + '，請於後續洽談時確認場地安排。</p>'
     : '';
+  const pricingBasis = durationPrices[data.duration]
+    ? '計價依據：指定時長 ' + data.durationLabel
+    : '計價依據：方案建議時長與參考費用';
   const equipmentNote = data.audio === 'no'
     ? '<p class="muted">現場無設備，可提前協調我方自備支援，費用另計。此參考區間尚未包含設備支援費。</p>'
     : data.audio === 'unknown'
       ? '<p class="muted">場地設備尚未確認，請於後續洽談時確認音響及麥克風安排。</p>'
       : '';
+  const equipmentDetails = [];
+  if (data.microphone === '現場無設備，需協調支援' && data.audio === 'yes') {
+    equipmentDetails.push('設備選項顯示可提供音響麥克風，但麥克風形式選擇了需協調支援，請於 LINE 確認。');
+  }
+  if (data.music === '無法播放，需協調支援') {
+    equipmentDetails.push('現場音樂播放需協調支援，相關設備與費用請於 LINE 確認。');
+  }
+  const detailsNote = equipmentDetails.map(text => '<p class="muted">' + text + '</p>').join('');
   const travelNote = data.city !== '尚未確定' && !['臺北市', '新北市'].includes(data.city)
     ? '<p class="muted">活動地點在雙北以外，車馬費另議，尚未計入以下參考費用。</p>'
     : '';
   const summary = [
     '您好，我想詢問演出檔期與正式報價。',
-    '活動日期與詳細地址：',
-    '活動縣市：' + data.city,
-    '場合：' + data.occasion,
-    '現場配置：' + form.elements.layout.selectedOptions[0].textContent,
-    '觀眾：' + data.people + ' 人｜舞台：' + ({yes:'一般舞台',large:'大型舞台',no:'無',unknown:'尚未確認'})[data.stage],
-    '預計演出預算：' + data.budgetLabel,
-    '音響及麥克風：' + ({yes:'可提供',no:'需協調我方支援（另計費）',unknown:'尚未確認'})[data.audio],
-    '項目：' + items.map(item => item.name).join('、'),
-    '網站未稅參考費用：' + money(low) + ' – ' + money(high),
+    '詢問方案：' + items.map(item => item.name).join('、'),
+    ...bookingDetails(data),
+    '',
+    '網站參考費用（未稅）：' + money(low) + '～' + money(high),
+    '實際演出內容、場地設備及正式報價，請協助確認，謝謝！',
   ].join('\n');
-  return `<article><h3>${items.length === 1 ? items[0].name : '自選組合'}</h3><div class="scheme-description">${items.map(item => '<p>' + descriptions[item.name] + '</p>').join('')}</div><p class="total">${money(low)} – ${money(high)}</p>${stageNote}${equipmentNote}${travelNote}<ul>${items.map(item => '<li>' + item.name + ' · 建議時長 ' + item.minutes + ' 分鐘 · ' + money(item.low) + '～' + money(item.high) + '</li>').join('')}</ul><button class="secondary copy-quote copy-recommended" type="button" data-summary="${encodeURIComponent(summary)}">複製這個方案</button><p class="copy-status" role="status"></p></article>`;
+  return `<article><h3>${items.length === 1 ? items[0].name : '自選組合'}</h3><div class="scheme-description">${items.map(item => '<p>' + descriptions[item.name] + '</p>').join('')}</div><p class="total">${money(low)} – ${money(high)}</p><p class="muted">${pricingBasis}（未稅）</p>${stageNote}${equipmentNote}${detailsNote}${travelNote}${data.duration === 'discuss' ? '<p class="muted">演出時長另行討論，目前先以方案建議時長提供參考價格。</p>' : data.duration !== 'default' ? '<p class="muted">你希望的演出時長為' + data.duration + '，參考價格依指定時長費用標準試算，實際安排請於 LINE 確認。</p>' : ''}<ul>${items.map(item => '<li>' + item.name + ' · 建議時長 ' + item.minutes + ' 分鐘 · ' + money(item.low) + '～' + money(item.high) + '</li>').join('')}</ul><button class="secondary copy-quote copy-recommended" type="button" data-summary="${encodeURIComponent(summary)}">複製這個方案</button><p class="copy-status" role="status"></p></article>`;
 }
 function originalPreference(items, data) {
   if (!items.length) return '';
@@ -365,15 +436,10 @@ function originalPreference(items, data) {
   const summary = [
     '您好，我仍希望洽談原本選擇的方案，請協助評估是否能調整安排。',
     '希望方案：' + items.map(item => item.name).join('、'),
-    '活動日期與詳細地址：',
-    '活動縣市：' + data.city,
-    '場合：' + data.occasion + '｜人數：' + data.people,
-    '現場配置：' + form.elements.layout.selectedOptions[0].textContent,
-    '舞台：' + ({yes:'一般舞台',large:'大型舞台',no:'無',unknown:'尚未確認'})[data.stage],
-    '音響及麥克風：' + ({yes:'可提供',no:'需支援（另計費）',unknown:'尚未確認'})[data.audio],
-    '預計演出預算：' + data.budgetLabel,
+    ...bookingDetails(data),
+    '',
     '待討論事項：' + (limitations.join('；') || '場地、設備、檔期及正式報價待確認'),
-    '此為客戶偏好，演出能否安排及價格待確認。',
+    '演出能否安排及價格，請協助確認，謝謝！',
   ].join('\n');
   return '<div class="original-preference"><p>仍希望安排原方案？可帶著偏好與限制，請我們評估調整。</p><button class="secondary copy-quote copy-original" type="button" data-summary="' + encodeURIComponent(summary) + '">複製原本想要的方案</button><p class="copy-status" role="status"></p></div>';
 }
@@ -388,6 +454,13 @@ function updateQuote() {
       (['社團課程', '魔術體驗課', '親子工作坊'].includes(data.occasion) && data.type === 'all')) {
     const title = '魔術教學與體驗';
     result.innerHTML = heading + '<h3>' + title + '</h3><p>請透過 LINE 提供活動日期、地點、人數與預算，確認內容及報價。</p><a class="button" href="https://line.me/R/ti/p/@437nleof" target="_blank" rel="noopener">用 LINE 詢問 ↗</a>';
+    return;
+  }
+  if (!data.budgetSelected || !data.duration) {
+    const missing = [];
+    if (!data.budgetSelected) missing.push('預計演出預算');
+    if (!data.duration) missing.push('希望演出時長');
+    result.innerHTML = heading + '<h3>先選擇預算與時長</h3><p>請選擇' + missing.join('及') + '，即可查看推薦方案與參考價格。</p>';
     return;
   }
   if ((data.budget !== Infinity && (!Number.isFinite(data.budget) || data.budget < 0)) ||
@@ -406,8 +479,8 @@ function updateQuote() {
     });
     const budget = budgetMessage(selected, data);
     if (budget) messages.push('自選組合：' + budget);
-    if (!messages.length) {
-      result.innerHTML = heading + '<p>你的自選方案</p>' + quote(selected, data) + footnote + booking;
+    if (selected.every(item => restrictions(item, data).length === 0)) {
+      result.innerHTML = heading + notice(messages) + '<p>你的自選方案</p>' + quote(selected, data) + footnote + booking;
       return;
     }
   } else if (data.mode === 'custom') {
@@ -428,14 +501,11 @@ function updateQuote() {
     const minimum = Math.min(...requested.map(item => price(item, data.people)));
     messages.push('所選類型最低起價為 ' + money(minimum) + '，比預算多 ' + money(minimum - data.budget) + '。');
   }
-  const fullRangeMatches = requested.filter(item => item.high <= data.budget);
   const affordableAlternatives = pool.filter(item => item.high <= data.budget);
-  let recommendationPool = fullRangeMatches.length ? fullRangeMatches
-    : affordableAlternatives.length ? affordableAlternatives
-    : matchingAffordable.length ? matchingAffordable : pool;
-  if (requested.length && !fullRangeMatches.length && affordableAlternatives.length &&
+  let recommendationPool = matchingAffordable.length ? matchingAffordable : pool;
+  if (requested.length && !matchingAffordable.length && affordableAlternatives.length &&
       data.mode === 'recommend' && data.type !== 'all') {
-    messages.push('所選方案的價格區間超出預算，以下推薦整個參考區間都在預算內的替代方案。');
+    messages.push('所選方案起價超出預算，以下提供可考慮的替代方案。');
   }
   const concentratedViewing = data.layout === 'stage' && ['yes', 'large'].includes(data.stage);
   const requestedCloseUp = ['沿桌演出', '造型氣球'].includes(data.type);
@@ -472,6 +542,9 @@ function updateOccasions() {
   if (occasionGroups[form.elements.occasionCategory.value].includes(previous)) select.value = previous;
 }
 form.addEventListener('input', event => {
+  if (event.target.name === 'eventPeriod') {
+    document.querySelector('#event-time-field').hidden = form.elements.eventPeriod.value !== '指定時間';
+  }
   if (event.target.name === 'occasionCategory') updateOccasions();
   if (event.target.name !== 'item') renderChoices(readForm());
   updateQuote();
@@ -485,22 +558,22 @@ document.querySelectorAll('[data-scheme]').forEach(link => {
   });
 });
 form.addEventListener('submit', event => event.preventDefault());
-result.addEventListener('click', async event => {
-  const button = event.target.closest('.copy-quote');
-  if (!button) return;
-  const summary = decodeURIComponent(button.dataset.summary);
-  const status = button.nextElementSibling;
+async function copyText(text, status) {
   try {
-    await navigator.clipboard.writeText(summary);
+    await navigator.clipboard.writeText(text);
     status.textContent = '已複製，可貼到 LINE 對話。';
   } catch {
     const field = document.createElement('textarea');
-    field.setAttribute('aria-label', '活動需求與估價');
+    field.setAttribute('aria-label', '可複製的詢問內容');
     field.readOnly = true;
-    field.value = summary;
+    field.value = text;
     status.replaceChildren('請複製下方內容，再貼到 LINE 對話。', field);
     field.select();
   }
+}
+result.addEventListener('click', event => {
+  const button = event.target.closest('.copy-quote');
+  if (button) copyText(decodeURIComponent(button.dataset.summary), button.nextElementSibling);
 });
 
 updateOccasions();
