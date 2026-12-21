@@ -1,23 +1,7 @@
-const catalog = [
-  {name:'沿桌演出',type:'close',minutes:'20～30',min:20,max:null,stage:false,audio:false,low:8000,high:10000,occasions:['飯店與餐飲活動','私人派對']},
-  {name:'全場互動秀',type:'interactive',minutes:'15～30',min:20,max:null,stage:false,audio:true,low:10000,high:18000,occasions:[]},
-  {name:'主題舞台秀',type:'stage',minutes:'15～30',min:20,max:null,stage:true,audio:true,low:10000,high:18000,occasions:[]},
-  {name:'大型舞台演出',type:'stage',minutes:'20～30',min:1,max:1000,stage:true,large:true,audio:true,low:15000,high:20000,occasions:['企業活動','婚禮','校園活動','飯店與餐飲活動','公開與公益活動','交流活動'],exclude:['員工家庭日','餐廳駐點','迎賓接待','VIP 貴賓接待']},
-  {name:'歡樂氣球秀',type:'balloon',minutes:'20～40',min:1,max:null,stage:false,audio:true,low:10000,high:15000,occasions:[]},
-  {name:'魔幻氣球秀',type:'mixed',minutes:'20～40',min:1,max:null,stage:false,audio:true,low:10000,high:18000,occasions:[]},
-  {name:'造型氣球',type:'balloonStation',minutes:'30～60',min:1,max:null,stage:false,audio:false,low:6000,high:10000,occasions:[]},
-];
-const durationPrices = {"10": [[6000, 8000], [8000, 10000], [8000, 10000], [15000, 20000], [6000, 8000], [8000, 10000], [4000, 6000]], "20": [[8000, 10000], [10000, 15000], [10000, 15000], [15000, 20000], [10000, 15000], [8000, 10000], [6000, 8000]], "30": [[8000, 10000], [10000, 15000], [10000, 15000], [15000, 20000], [10000, 15000], [10000, 15000], [8000, 10000]], "40": [[8000, 10000], [15000, 18000], [15000, 18000], [20000, 25000], [10000, 15000], [15000, 18000], [8000, 10000]], "50": [[8000, 10000], [15000, 18000], [15000, 18000], [20000, 30000], [15000, 18000], [15000, 18000], [8000, 10000]], "60": [[8000, 10000], [15000, 18000], [15000, 18000], [20000, 30000], [15000, 18000], [15000, 18000], [8000, 10000]]};
-const defaultPrices = catalog.map(item => [item.low, item.high]);
-const descriptions = {
-  "沿桌演出": "魔術師走入賓客桌邊或聚會人群，以撲克牌、硬幣與生活小物帶來近距離魔術。適合餐敘暖場、VIP 接待與私人派對。",
-  "全場互動秀": "結合舞台視覺魔術與觀眾參與橋段，邀請嘉賓共同完成魔術，帶動現場氣氛。適合尾牙春酒、謝師宴與企業活動。",
-  "主題舞台秀": "以舞台編排與音樂節奏呈現具故事感的魔術，從經典手法到幻術效果逐步展開。適合企業晚宴、婚宴主秀、品牌發表與開幕典禮。",
-  "大型舞台演出": "為中大型活動規劃的舞台秀，結合大型幻術道具、聲光節奏與視覺效果。適合大型企業年會、藝術節慶與企業活動。",
-  "歡樂氣球秀": "隨音樂現場創作造型氣球，搭配肢體互動與大型氣球作品，適合親子家庭與不同年齡層的觀眾。",
-  "魔幻氣球秀": "融合視覺魔術與造型氣球，結合魔術橋段和氣球互動。適合家庭日、校園慶典及多元年齡層的活動。",
-  "造型氣球": "在現場定點製作動物、花束、皇冠等造型氣球，讓賓客近距離參與並帶走作品。適合園遊會、商場活動與婚宴迎賓。"
-};
+const catalog = [{"name":"沿桌演出","type":"close","minutes":"20～30","min":20,"max":null,"stage":false,"audio":false,"low":8000,"high":10000,"occasions":["飯店與餐飲活動","私人派對"],"priority":0},{"name":"舞台互動秀","type":"interactive","minutes":"15～30","min":20,"max":null,"stage":false,"audio":true,"low":10000,"high":18000,"occasions":[],"priority":0},{"name":"主題舞台秀","type":"stage","minutes":"15～30","min":20,"max":null,"stage":true,"audio":true,"low":10000,"high":18000,"occasions":[],"priority":0},{"name":"大型舞台演出","type":"stage","minutes":"20～30","min":1,"max":1000,"stage":true,"large":true,"audio":true,"low":15000,"high":20000,"occasions":["企業活動","婚禮","校園活動","飯店與餐飲活動","公開與公益活動","交流活動"],"exclude":["員工家庭日","餐廳駐點","迎賓接待","VIP 貴賓接待"],"priority":0},{"name":"歡樂氣球秀","type":"balloon","minutes":"20～40","min":1,"max":null,"stage":false,"audio":true,"low":10000,"high":15000,"occasions":[],"priority":0},{"name":"魔幻氣球秀","type":"mixed","minutes":"20～40","min":1,"max":null,"stage":false,"audio":true,"low":10000,"high":18000,"occasions":[],"priority":0},{"name":"造型氣球","type":"balloonStation","minutes":"30～60","min":1,"max":null,"stage":false,"audio":false,"low":6000,"high":10000,"occasions":[],"priority":0}];
+const durationPrices = {"10":[[6000,8000],[8000,10000],[8000,10000],[15000,20000],[6000,8000],[8000,10000],[4000,6000]],"20":[[8000,10000],[10000,15000],[10000,15000],[15000,20000],[10000,15000],[8000,10000],[6000,8000]],"30":[[8000,10000],[10000,15000],[10000,15000],[15000,20000],[10000,15000],[10000,15000],[8000,10000]],"40":[[8000,10000],[15000,18000],[15000,18000],[20000,25000],[10000,15000],[15000,18000],[8000,10000]],"50":[[8000,10000],[15000,18000],[15000,18000],[20000,30000],[15000,18000],[15000,18000],[8000,10000]],"60":[[8000,10000],[15000,18000],[15000,18000],[20000,30000],[15000,18000],[15000,18000],[8000,10000]]};
+const defaultPrices = catalog.map(item=>[item.low,item.high]);
+const descriptions = {"沿桌演出":"魔術師走入賓客桌邊或聚會人群，以撲克牌、硬幣與生活小物帶來近距離魔術。適合餐敘暖場、VIP 接待與私人派對。","主題舞台秀":"以舞台編排與音樂節奏呈現具故事感的魔術，從經典手法到幻術效果逐步展開。適合企業晚宴、婚宴主秀、品牌發表與開幕典禮。","大型舞台演出":"為中大型活動規劃的舞台秀，結合大型幻術道具、聲光節奏與視覺效果。適合大型企業年會、藝術節慶與企業活動。","歡樂氣球秀":"隨音樂現場創作造型氣球，搭配肢體互動與大型氣球作品，適合親子家庭與不同年齡層的觀眾。","魔幻氣球秀":"融合視覺魔術與造型氣球，結合魔術橋段和氣球互動。適合家庭日、校園慶典及多元年齡層的活動。","造型氣球":"在現場定點製作動物、花束、皇冠等造型氣球，讓賓客近距離參與並帶走作品。適合園遊會、商場活動與婚宴迎賓。","舞台互動秀":"結合舞台視覺魔術與觀眾參與橋段，邀請嘉賓共同完成魔術，帶動現場氣氛。適合尾牙春酒、謝師宴與企業活動。"};
 const money = value => 'NT$' + value.toLocaleString('zh-TW');
 const price = item => item.low;
 const maxPrice = items => items.reduce((sum,item) => sum + item.high,0);
@@ -162,7 +146,7 @@ function chooseBest(pool, data) {
   return [...candidates].sort((a, b) => {
     const stagePreference = item => Number(data.layout === 'stage' && item.type === 'stage');
     const occasion = item => Number((item.occasions.length === 0 || item.occasions.includes(data.occasionGroup)));
-    return stagePreference(b) - stagePreference(a) || occasion(b) - occasion(a) || b.high - a.high || b.low - a.low;
+    return (b.priority||0)-(a.priority||0) || stagePreference(b) - stagePreference(a) || occasion(b) - occasion(a) || b.high - a.high || b.low - a.low;
   })[0];
 }
 function equipmentQuestions(data) {
