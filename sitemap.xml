@@ -21,7 +21,7 @@
       <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-red-curtain-stage.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-triangle-frame.webp</image:loc>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-levitation.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-taipei-education-silk.webp</image:loc>
@@ -66,11 +66,20 @@
       <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-theatre-lecture.webp</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-ntub.webp</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://jeffnien.github.io/jeffmagicco/workshop.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://jeffnien.github.io/jeffmagicco/cases.html</loc>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-wolf-duo.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-stage-fan.webp</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-taipei-education-silk.webp</image:loc>
     </image:image>
@@ -117,7 +126,7 @@
       <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-family-theatre.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-family-teddy.webp</image:loc>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-gloves.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -138,13 +147,16 @@
       <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-illusion-stage.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-triangle-frame.webp</image:loc>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-basket.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://jeffnien.github.io/jeffmagicco/interactive.html</loc>
     <image:image>
       <image:loc>https://jeffnien.github.io/jeffmagicco/participation.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-yangming-guest.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -197,6 +209,9 @@
     <image:image>
       <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-triangle-frame.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-ribbons.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://jeffnien.github.io/jeffmagicco/videos.html</loc>
@@ -209,6 +224,165 @@
   </url>
   <url>
     <loc>https://jeffnien.github.io/jeffmagicco/contact.html</loc>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/portrait.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jeffnien.github.io/jeffmagicco/gallery.html</loc>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-red-curtain-stage.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-taipei-education-silk.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-taipei-education-doves.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-card-show.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/participation.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-ribbons.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-triangle-frame.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-clock.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-blue-mist.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-illusion-duo.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/hero.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/curtain.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-illusion-stage.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-basket.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-scarlet-silk.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-illusion-box.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-levitation.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-wolf-duo.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-gloves.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-stage-fan.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-family-theatre.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-rainbow.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-red-cloth.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-hands.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-stance.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-profile-stage.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-wand.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-wolf-interaction.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-sdg.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-cape.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-cape-hands.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-wide-stage.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-black-box.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-reveal.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-learning-festival.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-family-teddy.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-silver-cape.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-audience-fan.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-yangming-anniversary.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-yangming-guest.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-christmas-balloons.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-regent-taipei.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-regent-group.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/lecture.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-theatre-lecture.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-ntub.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-school-stage.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-school-flame.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/theatre.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-theatre-table.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://jeffnien.github.io/jeffmagicco/jeff-magic-theatre-mask.webp</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://jeffnien.github.io/jeffmagicco/portrait.webp</image:loc>
     </image:image>
